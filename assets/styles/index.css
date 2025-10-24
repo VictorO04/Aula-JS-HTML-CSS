@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    transition:
+    background-color 0.5s,
+    color 0.5s;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main {
+    margin-top: 120px;
+}
+
+body.claro {
+    background-color: white;
+    color: black;
+}
+
+body.escuro {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    transition: color 0.4s;
+}
+
+button {
+    background-color: rgb(158, 61, 61);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer; 
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: rgb(212, 85, 85);
+}
